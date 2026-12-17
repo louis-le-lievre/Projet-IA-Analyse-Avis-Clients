@@ -52,7 +52,7 @@ Un seuil de confiance de 80 % permet de distinguer les prédictions acceptées a
 - Python
 - PyTorch
 - Keras 3
-- Hugging Face Transformers
+- Hugging Face Transformers 
 - Scikit-learn
 - Pandas / NumPy
 - Matplotlib / Seaborn
